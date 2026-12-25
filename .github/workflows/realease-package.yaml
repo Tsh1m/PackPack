@@ -19,7 +19,7 @@ jobs:
         needs: build
         runs-on: ubuntu-latest
         permissions:
-            packages: none
+            packages: write
             contents: read
         steps:
             - uses: actions/checkout@v6
