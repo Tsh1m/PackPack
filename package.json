@@ -1,0 +1,18 @@
+{
+    "name": "@Tsh1m/PackPack",
+    "version": "1.0.0",
+    "description": "Just a test for github package",
+    "homepage": "https://github.com/Tsh1m/PackPack#readme",
+    "bugs": {
+        "url": "https://github.com/Tsh1m/PackPack/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Tsh1m/PackPack.git"
+    },
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "test": "exit 0"
+    }
+}
